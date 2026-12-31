@@ -18,4 +18,11 @@ Folder: [EP141-meta-muse-birou](EP141-meta-muse-birou)
 - `Inbox_Demo_5_Mailuri.txt`, `3_Oferte_Demo.txt`, `Agenda_Saptamana_Demo.csv`: datele demo pentru test
 - `Raspunsuri.md`: răspunsurile corecte, de deschis după test
 
+## Tutorial Muse: 5 sarcini reale, de la zero
+Folder: [TC03-tutorial-muse](TC03-tutorial-muse)
+- `Cererile_exacte.txt`: cele 5 cereri din episod, de copiat
+- `Bonuri_Sibiu.csv`: fișierul cu bonuri inventate, cu o dublură și o comandă ascunsă puse intenționat
+- `Cifrele_corecte.txt`: rezultatul corect, de deschis după test
+- `rezervare-demo.html`: pagina de test cu formular; nu trimite și nu salvează date
+
 Toate firmele, persoanele și sumele sunt inventate. Canalul nu are nicio afiliere cu Microsoft sau Meta.
