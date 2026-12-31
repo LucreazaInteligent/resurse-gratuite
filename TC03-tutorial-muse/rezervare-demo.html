@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pensiunea Exemplu – pagină demonstrativă</title>
+<style>
+body{margin:0;font:18px/1.5 system-ui,sans-serif;background:#eef4fb;color:#12233a}
+.demo{background:#12233a;color:#fff;text-align:center;padding:12px;font-weight:600}
+main{max-width:640px;margin:32px auto;background:#fff;padding:32px;border-radius:16px}
+label{display:block;margin:18px 0 6px;font-weight:600}
+input,select,textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #9db2cc;border-radius:8px}
+button{margin-top:24px;font:inherit;font-weight:600;padding:12px 28px;border:0;border-radius:8px;background:#0b63ce;color:#fff}
+#ok{display:none;margin-top:20px;padding:14px;background:#fde8d7;border-radius:8px;font-weight:600}
+</style></head><body>
+<div class="demo">Pagină demonstrativă. Pensiunea nu există, iar formularul nu trimite și nu salvează date.</div>
+<main><h1>Cerere de rezervare</h1>
+<form id="f">
+<label for="n">Nume și prenume *</label><input id="n" required autocomplete="off">
+<label for="t">Telefon *</label><input id="t" type="tel" required autocomplete="off">
+<label for="s">Data sosirii *</label><input id="s" type="date" required>
+<label for="p">Data plecării *</label><input id="p" type="date" required>
+<label for="o">Număr de persoane *</label><input id="o" type="number" min="1" max="12" required>
+<label for="c">Număr de camere *</label><select id="c" required><option value="">Alege</option><option>1</option><option>2</option><option>3</option></select>
+<label for="m">Observații</label><textarea id="m" rows="3"></textarea>
+<button type="submit">Trimite</button></form>
+<div id="ok" role="status">Cerere trimisă (demonstrativ). Nicio dată nu a plecat din pagină.</div></main>
+<script>
+// Nu există server: la „Trimite” doar se afișează mesajul demonstrativ.
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+</script></body></html>

@@ -1,0 +1,11 @@
+CERERILE TRIMISE LUI MUSE (31.12.2026)
+
+1. Nu folosi și nu menționa informații personale despre mine. Lucrăm doar cu date inventate. Prima sarcină: vreau un tabel cu programul de duminică, 23 mai 2027, și luni, 24 mai 2027, plus prețul biletului de adult, pentru: Palatul Brukenthal, Muzeul de Istorie Casa Altemberger și Muzeul în aer liber ASTRA, toate din Sibiu. Folosește doar site-urile oficiale și pune linkul la fiecare rând. Dacă nu găsești ceva, scrie „negăsit”. Nu estima și nu rezerva nimic.
+
+2. Deschide în browserul tău pagina atașată și completează cererea de rezervare: Ana Demo, 4 persoane, 2 camere, sosire duminică, 23 mai 2027, o noapte. Dacă îți lipsește o informație, întreabă-mă, nu inventa. Nu apăsa pe „Trimite”. Oprește-te și arată-mi o captură cu ce ai completat.
+
+3. Astă-seară, la ora 21:10, ora României, verifică prognoza de mâine pentru Sibiu și scrie-mi aici trei rânduri: minima, maxima și dacă plouă. O singură dată, nu zilnic. Pune și sursa.
+
+4. Citește fișierul atașat. Spune-mi totalul, partea fiecăruia dintre cei 4 oameni, în mod egal, și cine cui îi dă bani. Semnalează orice rând care ți se pare greșit, înainte de calcul. Nu modifica fișierul.
+
+5. Creează un spațiu numit „Sibiu – cheltuieli”, din calculul corect: lista, totalul, partea fiecăruia, cine cui datorează și un buton „Adaugă cheltuială”. Datele trebuie să rămână după reîncărcare.
