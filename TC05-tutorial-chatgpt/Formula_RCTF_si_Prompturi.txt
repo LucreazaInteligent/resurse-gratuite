@@ -1,0 +1,65 @@
+================================================================================
+FORMULA R-C-T-F ȘI PROMPTURI PRACTICE — TC05 Tutorial ChatGPT
+Canal: @LucreazaInteligent | Site oficial ChatGPT: https://chatgpt.com
+================================================================================
+
+1. ȘABLONUL R-C-T-F (Rol + Context + Task + Format)
+--------------------------------------------------------------------------------
+Copiază și înlocuiește textul dintre paranteze drepte:
+
+ROL:     Acționează ca un [specialist / manager / profesor / consultant].
+CONTEXT: Situația reală este [publicul țintă, constrângeri, ton, ce știm deja].
+TASK:    Sarcina ta concretă este să [acțiune clară, măsurabilă].
+FORMAT:  Prezintă rezultatul ca [tabel / listă / e-mail max 120 cuvinte],
+         în română naturală, fără clișee de traducere din engleză.
+
+TRUC BONUS (adaugă la finalul oricărui prompt complex):
+„Înainte să îmi dai răspunsul final, pune-mi 3 întrebări scurte de clarificare.”
+
+
+2. PROMPT SLAB vs. PROMPT R-C-T-F (română naturală)
+--------------------------------------------------------------------------------
+[SLAB]:
+Scrie un e-mail de prezentare pentru servicii de contabilitate.
+
+[BUN — R-C-T-F]:
+ROL:     Ești consultant de comunicare pentru firme mici din România.
+CONTEXT: Scriu către administratori de SRL-uri care vor răspunsuri rapide și
+         clare, fără jargon contabil. Evită clișee precum „dedicat excelenței”,
+         „soluții sinergice” sau „nu ezitați să ne contactați”.
+TASK:    Redactează un e-mail scurt de prezentare pentru servicii de contabilitate
+         cu notificări din timp pentru termenele de plată.
+FORMAT:  Subiect (max 7 cuvinte) + corp max 80 de cuvinte + invitație la un apel
+         scurt de 10 minute săptămâna aceasta.
+
+
+3. PROMPT PENTRU ANALIZĂ EXCEL / CSV (urcă Vanzari_Demo_2027.csv)
+--------------------------------------------------------------------------------
+Analizează fișierul Vanzari_Demo_2027.csv atașat.
+1. Calculează totalul general de vânzări (RON) și verifică dacă coloana
+   Total_RON corespunde cu Cantitate × Pret_Unitar_RON pe fiecare rând.
+2. Grupează vânzările pe Categorie și pe Oraș (sortat descrescător).
+3. Semnalează orice neconcordanță sau produs cu volum mic.
+Format: tabele scurte + 3 concluzii practice.
+
+
+4. PROMPT PENTRU ANALIZĂ PDF (urcă Contract_Servicii_DEMO.pdf)
+--------------------------------------------------------------------------------
+Citește doar textul din Contract_Servicii_DEMO.pdf atașat. Nu presupune nimic
+care nu apare în document.
+Extrage într-un tabel:
+- Părțile contractante
+- Valoarea lunară și moneda
+- Termenul de plată (zile de la emiterea facturii)
+- Penalizările de întârziere
+- Condițiile de reziliere / preaviz
+Dacă o informație lipsește, scrie explicit: „NU APARE ÎN CONTRACT”.
+
+
+5. ȘABLON PENTRU INSTRUCȚIUNI PERSONALIZATE (Settings → Personalization)
+--------------------------------------------------------------------------------
+- Răspunde în limba română naturală, direct și concis.
+- Evită formulele umflate și traducerile rigide din engleză.
+- Când îți lipsesc informații, întreabă-mă sau spune ce lipsește — nu inventa
+  cifre, legi, date sau citate.
+- Pentru răspunsuri lungi, folosește subtitluri scurte și bullet points.
