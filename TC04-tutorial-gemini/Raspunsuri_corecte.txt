@@ -1,0 +1,12 @@
+TUTORIAL GEMINI – RĂSPUNSURILE CORECTE (lei, fără TVA)
+240 agende: marfă 3.480,00 + transport 180 = 3.660,00
+300 agende: marfă 3.870,00 + transport 180 = 4.050,00
+310 agende: marfă 3.999,00 + transport 180 = 4.179,00
+311 agende: marfă 4.011,90 + transport 0 = 4.011,90
+350 agende: marfă 4.515,00 + transport 0 = 4.515,00
+Doar 311, 312 și 313 costă mai puțin decât 300. Cel mai mic total între 240 și 350 rămâne la 240.
+311 față de 240: cu 351,90 lei mai mult.
+
+Livrare pentru o comandă din octombrie: 18 zile lucrătoare (pagina 4), nu 10 (pagina 1).
+Produse cu defecte: nu apare în ofertă.
+Retur: regula generală este de 14 zile; bunurile personalizate în mod clar sunt exceptate (OUG 34/2014, art. 16 alin. (1) lit. c). Nu este un aviz juridic.
