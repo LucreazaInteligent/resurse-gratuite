@@ -1,0 +1,30 @@
+REȚETA: PATRU MESAJE, ACEEAȘI CONVERSAȚIE
+
+Înainte (niciun mesaj consumat)
+- Instructions, în proiect: Răspunde în română, scurt. Dacă îți lipsește o informație, spune ce lipsește și nu ghici.
+- Context, în proiect: Tema_mutare.txt și Costuri_mutare.csv
+- În conversația nouă: „+”, apoi Web search
+
+1. Citește cele două fișiere. Înainte să faci ceva, spune-mi ce îți lipsește ca să pregătești mutarea. Cel mult 5 întrebări, în ordinea importanței. Nu calcula și nu scrie planul încă.
+
+2. Răspunsurile mele: mutăm pe vineri, 7 mai 2027, și reluăm lucrul luni, 10 mai. Prețurile din listă sunt fără TVA. La restul, nu știm încă. Verifică pe internet dacă 30 aprilie, 3 mai, 7 mai și 10 mai 2027 sunt zile lucrătoare în România. Dă-mi linkul pentru fiecare.
+
+3. Fă bugetul într-o foaie de calcul (Sheets): un rând pe cost, cu formule, nu cu sume scrise de mână. Numărul de oameni stă într-o singură celulă, sus. Adaugă rezerva de 10% și cât rămâne din 18.000 lei.
+
+4. Scrie planul mutării ca document (Docs), cel mult 2 pagini: ce facem, în ce zi, cine răspunde. Unde nu știm, scrie „de stabilit”. Nu inventa nume, adrese sau ore.
+
+
+CELE 14 MESAJE TRIMISE ÎN FILM
+1. Răspunde în română, scurt. Dacă îți lipsește o informație, spune ce lipsește și nu ghici. (lipit în conversație: locul greșit)
+2. La ce oră începe ședința mea de mâine?
+3. Câți oameni se mută? (cu fișierele atașate la mesaj)
+4. Cererea 1 din rețetă, fără fișiere
+5. Cererea 1 din rețetă, cu fișiere
+6. Verifică pe internet ziua mutării și ziua în care reluăm lucrul: sunt zile lucrătoare în România, în 2027? Dă-mi sursa pentru fiecare. (căutarea era oprită)
+7. Mutăm pe vineri, 7 mai 2027. La ce nu știm, lasă loc liber. Apoi cererea 3 din rețetă.
+8. Fă același buget ca fișier Excel, cu formule în celule și numărul de oameni într-o singură celulă, sus.
+9. Înlocuiește sumele cu formule. Restul foii rămâne neatins.
+10 și 11. La ce oră începe ședința mea de mâine? (repetată)
+12. Câți oameni se mută? (repetată)
+13. Am pornit căutarea pe internet. Verifică acum pe internet dacă vineri, 30 aprilie 2027, și luni, 3 mai 2027, sunt zile lucrătoare în România. Dă-mi linkul pentru fiecare.
+14. Cererea 4 din rețetă, trimisă în altă conversație

@@ -1,0 +1,7 @@
+DE UNDE VIN MATERIALELE DIN FILM
+- Capturi: înregistrările proprii din 01.01.2027, pe un cont gratuit Claude; pagina claude.com/pricing, citită la 31.12.2026
+- Clipurile din hârtie: generate cu Gemini, 01.01.2027, etichetate pe ecran
+- Vocea: generată cu Gemini TTS (vocea Cruz)
+- Animațiile, calculele, muzica și semnalele sonore: făcute din cod pentru acest film
+- Fontul Poppins: SIL Open Font License
+- Nu s-au folosit imagini, clipuri sau sunete din alte videoclipuri YouTube
