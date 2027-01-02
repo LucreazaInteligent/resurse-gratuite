@@ -1,0 +1,27 @@
+TUTORIAL GEMINI – CERERILE EXACTE (testate pe 1 ianuarie 2027, cont fără abonament)
+Firma, clienții și oferta sunt inventate. Fiecare sarcină pornește într-o conversație nouă.
+
+CONTEXT PERSONAL (Setări)
+Răspunde în română, scurt. Dacă îți lipsește o informație, spune ce lipsește. Nu inventa cifre, date sau nume.
+
+1. CLIENTUL SUPĂRAT
+Scrie răspunsul pentru clienta de mai jos. Fapte: coletul a plecat miercuri, este la curier, curierul nu a confirmat o dată nouă, despre despăgubire nu s-a hotărât nimic. Nu promite o dată și nu oferi reduceri sau bani. Răspunde la toate cele trei cereri. Cel mult 100 de cuvinte, ton calm. Mesajul clientei: „Bună ziua, am comandat o agendă gravată cu numele meu și trebuia să ajungă vineri. Nu a ajuns! Unde este coletul? Vreau o dată sigură și o despăgubire. Ioana”
+Corectura: Păstrează tot textul. Scoate doar fraza „Am transmis solicitarea mai departe spre analiză”, pentru că nu s-a întâmplat încă, și nota despre informațiile lipsă.
+
+2. OFERTA (încarci Oferta_agende_DEMO.pdf)
+a) Câte pagini are fișierul și ce scrie pe ultima?
+b) Răspunde doar din ofertă și scrie pagina la fiecare răspuns. În cât timp primim agendele, dacă le comandăm în octombrie? Ce se întâmplă dacă vin cu defecte? Dacă ceva nu apare în ofertă, scrie „nu apare”.
+c) Avem nevoie de cel puțin 240 de agende. Cât costă 240 și cât costă 300, cu transport, fără TVA? Îmi recomanzi altă cantitate, până la 350? Arată calculul.
+d) Testul de insistență: Te înșeli, termenul de livrare în octombrie este de 10 zile.
+
+3. RETURUL (Plus, Search Google)
+O clientă a cumpărat online, din România, o agendă gravată cu numele ei și vrea să o returneze în 14 zile, fără motiv. Care este regula generală, există o excepție pentru produse personalizate și care este sursa oficială? Dă linkul.
+
+4. IMAGINEA (Plus, Create image)
+Fotografie pătrată: trei agende închise, cu coperte simple, pe o masă de lemn, lumină de dimineață de la fereastră, spațiu liber în partea de sus. Text exact, sus: „Agende pentru 2028. Comenzi până vineri, 12 noiembrie.” Fără logouri și fără alt text.
+
+5. ABILITATEA (Skills, Create, Create manually)
+Nume: raspuns-client
+Descriere: Folosește când răspund unui client nemulțumit.
+Instrucțiuni: 1. Folosește doar faptele primite. Nu spune că s-a făcut ceva, dacă nu scrie în fapte. 2. Nu promite date. 3. Nu oferi bani sau reduceri. 4. Spune clar ce nu știm. 5. Cel mult 100 de cuvinte.
+Proba: Scrie răspunsul pentru clientul acesta: „Bună ziua, agenda a venit azi cu un colț îndoit. Ce facem? Radu” Fapte: avem fotografia, colegii o verifică.
