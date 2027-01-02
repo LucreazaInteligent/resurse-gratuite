@@ -25,4 +25,11 @@ Folder: [TC03-tutorial-muse](TC03-tutorial-muse)
 - `Cifrele_corecte.txt`: rezultatul corect, de deschis după test
 - `rezervare-demo.html`: pagina de test cu formular; nu trimite și nu salvează date
 
-Toate firmele, persoanele și sumele sunt inventate. Canalul nu are nicio afiliere cu Microsoft sau Meta.
+## Tutorial Claude gratuit: 4 mesaje, nu 14
+Folder: [TC02-tutorial-claude](TC02-tutorial-claude)
+- `Tema_mutare.txt`, `Costuri_mutare.csv`: proiectul de test, cu o problemă pusă intenționat
+- `Cereri.txt`: rețeta în patru mesaje și cele 14 mesaje din episod, de copiat
+- `Verificare.txt`: rezultatele corecte, de deschis după test
+- `LICENTE.txt`: de unde vin materialele din film
+
+Toate firmele, persoanele și sumele sunt inventate. Canalul nu are nicio afiliere cu Microsoft, Meta sau Anthropic.
